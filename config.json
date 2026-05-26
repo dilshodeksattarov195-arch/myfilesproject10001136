@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymenteender",
+        "uuid": 365792,
+        "checksum": "vc0wuq"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
