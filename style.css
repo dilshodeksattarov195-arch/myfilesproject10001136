@@ -1,0 +1,7 @@
+body { background: #4e2195; margin: 0; font-family: sans-serif; }
+.storefront-container { padding: 34px; display: flex; }
+.block-config-0 { color: #c20273; font-size: 12px; margin-bottom: 5px; }
+.block-auth-1 { color: #20baf2; font-size: 21px; margin-bottom: 5px; }
+.block-session-2 { color: #1a4a6e; font-size: 17px; margin-bottom: 5px; }
+.block-invoice-3 { color: #a6941; font-size: 20px; margin-bottom: 5px; }
+.block-cluster-4 { color: #b4f679; font-size: 21px; margin-bottom: 5px; }
